@@ -1,0 +1,4 @@
+name,description,image_file,trait_type_1,trait_value_1,trait_type_2,trait_value_2,trait_type_3,trait_value_3
+NFT #1,First NFT in the batch,image1.jpg,Background,Blue,Rarity,Common,Level,1
+NFT #2,First NFT in the batch,image2.jpg,Background,Red,Rarity,Rare,Level,5
+NFT #3,First NFT in the batch,image3.jpg,Background,green,Rarity,Common,Level,3
